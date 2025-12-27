@@ -1,0 +1,8 @@
+AutomationFramework\pageobjects\ProductCatalogue.class
+AutomationFramework\pageobjects\OrdersPage.class
+AutomationFramework\pageobjects\ConfirmPage.class
+AutomationFramework\pageobjects\CartPage.class
+AbstractComponents\AbstractComponent.class
+AutomationFramework\pageobjects\CheckOutPage.class
+AutomationFramework\pageobjects\LandingPage.class
+resources\ExtentReporterNG.class
